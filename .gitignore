@@ -1,0 +1,10 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# LaTeX build artifacts (if source is added later)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
